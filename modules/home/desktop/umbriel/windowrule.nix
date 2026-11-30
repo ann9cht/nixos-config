@@ -31,8 +31,8 @@
         match.app_id = "^kitty$";
         default_floating = true;
         default_floating_size_px = {
-          width = 640;
-          height = 400;
+          width = 390;
+          height = 530;
         };
       }
       {

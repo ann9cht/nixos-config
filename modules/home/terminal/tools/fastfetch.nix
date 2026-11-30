@@ -1,78 +1,86 @@
 {
   programs.fastfetch = {
     enable = true;
-
     settings = {
       logo = {
-        type = "auto";
-        source = ../../../../assets/fastfetch/nixos_logo_1.webp; # nix run nixpkgs#imagemagick -- -background none -density 384 input.svg -resize 1024x1024 output.webp
-        height = 9;
-        width = 23;
+        type = "data";
+        position = "top";
         padding = {
-          top = 1;
-          left = 3;
+          left = 6;
+          top = 0;
         };
+        source = ''
+             _  ___      ____  ____
+            / |/ (_)_ __/ __ \/ __/
+           /    / /\ \ / /_/ /\ \
+          /_/|_/_//_\_\\____/___/
+        '';
       };
-
       display = {
-        separator = "  ";
-        color.separator = "#cdd6f4";
+        separator = "";
+        key.width = 0;
       };
-
       modules = [
-        "break"
         {
-          type = "kernel";
-          key = "  kernel";
-          keyColor = "#89b4fa";
-          format = "{release}";
+          type = "custom";
+          key = "  ╭───────────╮";
+          format = "";
         }
         {
-          type = "uptime";
-          key = "  uptime";
-          keyColor = "#74c7ec";
+          type = "title";
+          format = "{user-name}";
+          key = "  │   user   │ ";
         }
         {
-          type = "shell";
-          key = "  shell ";
-          keyColor = "#94e2d5";
-          format = "{1}";
-        }
-        {
-          type = "command";
-          key = "  mem   ";
-          text = "free -m | awk 'NR==2{printf \"%.2f GiB / %.2f GiB\",$3/1024,$2/1024}'";
-          keyColor = "#a6e3a1";
-        }
-        {
-          type = "packages";
-          key = "  pkgs  ";
-          keyColor = "#f9e2af";
-          format = "{all}";
-        }
-        {
-          type = "command";
-          key = "  user  ";
-          text = "echo $USER";
-          keyColor = "#fab387";
-        }
-        {
-          type = "command";
-          key = "  hname ";
-          text = "hostnamectl hostname";
-          keyColor = "#f38ba8";
+          type = "title";
+          format = "{host-name}";
+          key = "  │   hname  │ ";
         }
         {
           type = "os";
-          key = "󰻀  distro";
-          keyColor = "#cba6f7";
           format = "{pretty-name}";
+          key = "  │ 󰻀  distro │ ";
         }
-        "break"
+        {
+          type = "kernel";
+          format = "{release}";
+          key = "  │   kernel │ ";
+        }
+        {
+          type = "uptime";
+          key = "  │   uptime │ ";
+        }
+        {
+          type = "shell";
+          format = "{pretty-name}";
+          key = "  │   shell  │ ";
+        }
+        {
+          type = "packages";
+          format = "{nix-system} sys · {nix-user} user";
+          key = "  │   pkgs   │ ";
+        }
+        {
+          type = "memory";
+          format = "{used} / {total}";
+          key = "  │   memory │ ";
+        }
+        {
+          type = "custom";
+          key = "  ├───────────┤";
+          format = "";
+        }
         {
           type = "colors";
           symbol = "circle";
+          key = "  │ 󰏘  colors │ ";
         }
+        {
+          type = "custom";
+          key = "  ╰───────────╯";
+          format = "";
+        }
+        { type = "break"; }
       ];
     };
   };
