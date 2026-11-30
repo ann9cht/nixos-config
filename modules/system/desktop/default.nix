@@ -1,6 +1,6 @@
 {
   imports = [
-    ./fcitx5.nix
+    ./fcitx5-lotus.nix
     ./fonts.nix
     ./qt.nix
     ./xdg.nix

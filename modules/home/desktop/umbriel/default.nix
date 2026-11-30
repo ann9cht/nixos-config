@@ -20,8 +20,9 @@
 
       layout = {
         extent_presets = [
-          0.4
-          0.6
+          0.333
+          0.5
+          0.667
           0.8
         ];
         scrolling.default_extent_fraction = 0.5;

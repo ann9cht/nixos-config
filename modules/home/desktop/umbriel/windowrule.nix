@@ -61,15 +61,15 @@
       }
       {
         match.app_id = "^zen-beta$";
-        default_scrolling_extent = 0.8;
+        default_scrolling_extent = 1.0;
       }
       {
         match.app_id = "^codium$";
-        default_scrolling_extent = 0.8;
+        default_scrolling_extent = 1.0;
       }
       {
         match.app_id = "^ONLYOFFICE$";
-        default_scrolling_extent = 0.8;
+        default_scrolling_extent = 1.0;
       }
       {
         match.title = "^(Picture-in-Picture|Picture in picture)$";

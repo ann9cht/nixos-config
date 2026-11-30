@@ -2,7 +2,9 @@
   imports = [
     ./emulator/kitty.nix
 
-    ./shell
+    ./shell/fish.nix
+    ./shell/starship.nix
+
     ./tools
   ];
 }
