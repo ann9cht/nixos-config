@@ -64,6 +64,10 @@
         default_scrolling_extent = 1.0;
       }
       {
+        match.app_id = "^helium$";
+        default_scrolling_extent = 1.0;
+      }
+      {
         match.app_id = "^codium$";
         default_scrolling_extent = 1.0;
       }

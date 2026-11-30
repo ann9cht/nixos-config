@@ -2,45 +2,42 @@
   programs.starship = {
     enable = true;
     enableFishIntegration = true;
-
     settings = {
-      add_newline = false;
-      format = " $cmd_duration $directory$git_branch\n   $character";
+      add_newline = true;
 
-      cmd_duration = {
-        min_time = 0;
-        format = "[](bold fg:252)[󰪢 $duration](bold bg:252 fg:235)[](bold fg:252)";
-      };
+      format = "[╭─](bright-black) $directory$git_branch$git_status$cmd_duration$line_break[╰─](bright-black) $character";
 
       directory = {
-        home_symbol = " ";
-        read_only = "  ";
-        style = "bg:#3a4f73 fg:#e8e4dc";
-        truncation_length = 2;
-        truncation_symbol = ".../";
-        format = "[](bold fg:#3a4f73)[󰉋 → $path]($style)[](bold fg:#3a4f73)";
-
-        substitutions = {
-          "Desktop" = "  ";
-          "Documents" = "  ";
-          "Downloads" = "  ";
-          "Music" = " 󰎈 ";
-          "Pictures" = "  ";
-          "Videos" = "  ";
-          "GitHub" = " 󰊤 ";
-        };
+        format = "[󰉋  $path]($style) ";
+        style = "bold blue";
+        truncation_length = 3;
+        truncation_symbol = "…/";
       };
 
       git_branch = {
-        symbol = "󰘬";
-        truncation_length = 12;
-        truncation_symbol = "";
-        format = " 󰜥 [](bold fg:252)[$symbol $branch(:$remote_branch)](fg:235 bg:252)[ ](bold fg:252)";
+        format = "[│](bright-black) [󰘬 $branch]($style) ";
+        style = "bold purple";
+      };
+
+      git_status = {
+        format = "([│](bright-black) $all_status$ahead_behind)";
+        staged = "[+$count](bold green) ";
+        modified = "[!$count](bold yellow) ";
+        untracked = "[?$count](bold red) ";
+        deleted = "[✘$count](bold red) ";
+        ahead = "[⇡$count](bold cyan) ";
+        behind = "[⇣$count](bold cyan) ";
+      };
+
+      cmd_duration = {
+        min_time = 2000;
+        format = "[│](bright-black) [󰥔 $duration]($style) ";
+        style = "bold bright-black";
       };
 
       character = {
-        success_symbol = "[ ](bold fg:#cdd6f4)";
-        error_symbol = "[ ](bold fg:#cdd6f4)";
+        success_symbol = "[󰄬](bold green)";
+        error_symbol = "[󰅖](bold red)";
       };
     };
   };
