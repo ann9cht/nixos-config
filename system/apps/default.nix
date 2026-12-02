@@ -1,7 +1,7 @@
 {
   imports = [
-    ./fcitx5-lotus.nix
-    ./onlyoffice.nix
+    ./fcitx5.nix
+    ./office.nix
     ./steam.nix
     ./waydroid.nix
   ];

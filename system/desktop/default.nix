@@ -2,7 +2,7 @@
   imports = [
     ./fonts.nix
     ./hyprland.nix
-    ./sddm-theme.nix
+    ./sddm.nix
     ./serpantinum.nix
     ./xdg.nix
   ];
