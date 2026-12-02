@@ -9,6 +9,7 @@
 
     settings = {
       shell.polkit_agent = true;
+      audio.enable_sounds = true;
       widget.tray.hide_passive = false;
     };
   };
