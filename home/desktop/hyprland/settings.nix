@@ -5,7 +5,7 @@ let
       inherit leaf;
       enabled = true;
       speed = 5;
-      bezier = "standard";
+      bezier = "myBezier";
     }
     // extra;
 
@@ -71,84 +71,28 @@ in
     };
 
     curve = [
-      (curve "specialWorkSwitch" [
+      (curve "myBezier" [
         [
           0.05
-          0.7
+          0.9
         ]
         [
           0.1
-          1
-        ]
-      ])
-      (curve "emphasizedAccel" [
-        [
-          0.3
-          0
-        ]
-        [
-          0.8
-          0.15
-        ]
-      ])
-      (curve "emphasizedDecel" [
-        [
-          0.05
-          0.7
-        ]
-        [
-          0.1
-          1
-        ]
-      ])
-      (curve "standard" [
-        [
-          0.2
-          0
-        ]
-        [
-          0
-          1
+          1.05
         ]
       ])
     ];
 
     animation = [
-      # layers
-      (anim "layersIn" {
-        speed = 5;
-        bezier = "emphasizedDecel";
-        style = "fade";
-      })
-      (anim "layersOut" {
-        speed = 4;
-        bezier = "emphasizedAccel";
-        style = "fade";
-      })
-      (anim "fadeLayers" { speed = 5; })
-
-      # windows
-      (anim "windowsIn" {
-        speed = 5;
-        bezier = "emphasizedDecel";
-      })
-      (anim "windowsOut" {
-        speed = 3;
-        bezier = "emphasizedAccel";
-      })
-      (anim "windowsMove" { speed = 6; })
-      (anim "workspaces" { speed = 5; })
-
-      (anim "specialWorkspace" {
-        speed = 4;
-        bezier = "specialWorkSwitch";
-        style = "slidefadevert 15%";
-      })
-
-      # fade / border
-      (anim "fade" { speed = 6; })
-      (anim "fadeDim" { speed = 6; })
-      (anim "border" { speed = 6; })
+      (anim "windows" { style = "popin 80%"; })
+      (anim "windowsOut" { style = "popin 80%"; })
+      (anim "layers" { style = "fade"; })
+      (anim "layersIn" { style = "fade"; })
+      (anim "layersOut" { style = "fade"; })
+      (anim "fade" { })
+      (anim "workspaces" { style = "slide"; })
+      (anim "specialWorkspaceIn" { style = "fade"; })
+      (anim "specialWorkspaceOut" { style = "fade"; })
     ];
   };
 }
