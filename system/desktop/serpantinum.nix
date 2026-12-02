@@ -6,11 +6,6 @@
 
   environment.systemPackages = with pkgs; [
     pulseaudio # pactl
-
-    # bảng nhớ tạm
-    cliphist
-    wl-clipboard
-
     evince # Xem trước pdf
   ];
 }
