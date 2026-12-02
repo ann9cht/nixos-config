@@ -1,9 +1,6 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/NixOS/nixos-artwork/master/logo/nix-snowflake-colours.svg" alt="NixOS" height="96">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/hyprland.svg" alt="Hyprland" height="96">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/ilyamiro/serpantinum/refs/heads/master/website/static/img/logo.svg" alt="Serpantinum" height="96">
 </p>
 
 <h1 align="center">ann9cht/nixos-config</h1>
