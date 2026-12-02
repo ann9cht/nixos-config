@@ -120,7 +120,7 @@ in
       (bind "${mod} + SHIFT + C" (exec "serpantinum msg toggle calendar") { })
       (bind "${mod} + D" (exec "serpantinum msg toggle network") { })
       (bind "${mod} + S" (exec "serpantinum msg toggle volume") { })
-      (bind "${mod} + comma" (exec "serpantinum msg toggle guide") { })
+      (bind "${mod} + comma" (exec "serpantinum msg toggle settings") { })
       (bind "${mod} + A" (exec "serpantinum msg bar autohide") { })
     ]
     ++ lib.concatMap (
