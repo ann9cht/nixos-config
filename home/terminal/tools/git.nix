@@ -21,6 +21,7 @@
         ba = "branch -a";
         bd = "branch -d";
         bdd = "branch -D";
+        bm = "branch -m";
 
         c = "commit";
         cl = "clone";

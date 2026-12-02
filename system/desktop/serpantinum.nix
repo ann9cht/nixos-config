@@ -2,10 +2,7 @@
 {
   imports = [ inputs.serpantinum.nixosModules.default ];
 
-  programs = {
-    serpantinum.enable = true;
-    ski.package = pkgs.ski;
-  };
+  programs.serpantinum.enable = true;
 
   environment.systemPackages = with pkgs; [
     pulseaudio # pactl

@@ -7,7 +7,15 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    serpantinum.url = "github:ilyamiro/serpantinum/320fece13b69451e8e46e2285c1574dd2c0ad1de";
+    ski = {
+      url = "github:ilyamiro/Ski";
+      flake = false;
+    };
+
+    serpantinum = {
+      url = "github:ilyamiro/serpantinum";
+      inputs.ski.follows = "ski";
+    };
 
     sddm-themes.url = "github:ann9cht/sddm-themes";
 
@@ -18,11 +26,6 @@
 
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    agenix = {
-      url = "github:ryantm/agenix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -74,7 +77,7 @@
         specialArgs = { inherit inputs vars; };
         modules = [
           ./host/nixdesk
-          ./modules/system
+          ./system
           inputs.nix-index-database.nixosModules.default
         ];
       };

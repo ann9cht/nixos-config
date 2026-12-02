@@ -1,7 +1,6 @@
 {
   imports = [
-    ./home-manager.nix
-    ./secrets.nix
+    ./hm.nix
 
     ./apps
     ./compat
