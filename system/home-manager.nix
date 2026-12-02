@@ -7,6 +7,6 @@
     useUserPackages = true;
     backupFileExtension = "bak";
     extraSpecialArgs = { inherit inputs vars; };
-    users.${vars.username} = import ../home;
+    users.${vars.username} = import "${inputs.self}/home";
   };
 }
