@@ -1,15 +1,7 @@
-{ inputs, ... }:
 {
   imports = [
     ./nh.nix
   ];
-
-  nixpkgs = {
-    config.allowUnfree = true;
-    overlays = [ (import ../../../overlays { inherit inputs; }) ];
-  };
-
-  documentation.enable = false;
 
   nix = {
     settings = {
@@ -21,4 +13,8 @@
       ];
     };
   };
+
+  documentation.enable = false;
+
+  nixpkgs.config.allowUnfree = true;
 }
