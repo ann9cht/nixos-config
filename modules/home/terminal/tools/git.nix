@@ -22,6 +22,7 @@
         bd = "branch -d";
         bdd = "branch -D";
 
+        c = "commit";
         cl = "clone";
 
         d = "diff";
