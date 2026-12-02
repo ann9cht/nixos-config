@@ -58,7 +58,7 @@
         host = "nixdesk";
         username = "ann9cht";
         home = "/home/${username}";
-        flakePath = "${home}/GitHub/nixos-config";
+        flakePath = "${home}/Projects/nixos-config";
         stateVersion = "26.05"; # Không đc sửa
       };
 

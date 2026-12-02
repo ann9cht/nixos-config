@@ -2,7 +2,7 @@
   programs.obsidian = {
     enable = true;
 
-    vaults.notes.target = "GitHub/Obsidian";
+    vaults.notes.target = "Projects/Obsidian";
 
     defaultSettings.app = {
       alwaysUpdateLinks = true;
