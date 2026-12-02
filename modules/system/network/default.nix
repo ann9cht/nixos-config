@@ -1,7 +1,6 @@
 {
   imports = [
     ./kdeconnect.nix
-    ./ssh.nix
     ./sunshine.nix
     ./tailscale.nix
   ];
