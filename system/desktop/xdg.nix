@@ -3,18 +3,12 @@
   xdg.portal = {
     extraPortals = with pkgs; [ xdg-desktop-portal-gtk ];
 
-    config = {
-      common.default = [
+    config.hyprland = {
+      default = [
         "hyprland"
         "gtk"
       ];
-      hyprland = {
-        default = [
-          "hyprland"
-          "gtk"
-        ];
-        "org.freedesktop.impl.portal.FileChooser" = [ "ski" ];
-      };
+      "org.freedesktop.impl.portal.FileChooser" = [ "ski" ];
     };
   };
 }
