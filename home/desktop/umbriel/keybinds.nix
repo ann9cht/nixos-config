@@ -3,11 +3,11 @@
     keybinds = {
       # apps
       "Mod+T" = {
-        action = "spawn kitty";
+        action = "spawn footclient";
         repeat = false;
       };
       "Mod+B" = {
-        action = "spawn kitty -e btop --force-utf";
+        action = "spawn footclient btop --force-utf";
         repeat = false;
       };
       "Mod+E" = {

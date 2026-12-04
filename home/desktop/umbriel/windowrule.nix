@@ -36,6 +36,14 @@
         };
       }
       {
+        match.app_id = "^footclient$";
+        default_floating = true;
+        default_floating_size_px = {
+          width = 520;
+          height = 480;
+        };
+      }
+      {
         match.app_id = "^org.kde.kdeconnect.app$";
         default_floating = true;
         default_floating_size_px = {

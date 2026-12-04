@@ -24,7 +24,7 @@
       remember_window_size = "no";
       confirm_os_window_close = 0;
 
-      scrollback_lines = 10000;
+      scrollback_lines = 20000;
       wheel_scroll_min_lines = 3;
 
       enable_audio_bell = "no";
