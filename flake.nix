@@ -69,7 +69,7 @@
         specialArgs = { inherit inputs vars; };
         modules = [
           ./host/nixdesk
-          ./modules/system
+          ./system
           inputs.nix-index-database.nixosModules.default
         ];
       };
