@@ -2,25 +2,17 @@
   programs.kitty = {
     enable = true;
 
-    keybindings = {
-      "ctrl+insert" = "copy_to_clipboard";
-      "shift+insert" = "paste_from_clipboard";
-    };
-
     settings = {
       font_family = "JetBrainsMono Nerd Font Mono";
-      font_size = "13.0";
-      bold_font = "auto";
-      italic_font = "auto";
-      bold_italic_font = "auto";
+      font_size = "12.0";
       modify_font = "cell_height 110%";
 
       cursor_shape = "beam";
-      cursor_beam_thickness = "1.5";
+      cursor_beam_thickness = "1";
       cursor_trail = 1;
 
       hide_window_decorations = "yes";
-      window_padding_width = 4;
+      window_padding_width = 8;
       remember_window_size = "no";
       confirm_os_window_close = 0;
 
