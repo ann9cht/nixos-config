@@ -5,7 +5,6 @@
     settings = {
       font_family = "JetBrainsMono Nerd Font Mono";
       font_size = "12.0";
-      modify_font = "cell_height 110%";
 
       cursor_shape = "beam";
       cursor_beam_thickness = "1";
