@@ -46,6 +46,11 @@ in
     systemd.enable = true;
 
     settings = {
+      audio = {
+        enable_sounds = true;
+        sound_volume = 1.0;
+      };
+
       bar = {
         order = [ "bar" ];
         bar = {
@@ -94,6 +99,7 @@ in
         settings_window_translucent = true;
         launcher.app_grid = true;
         screen_corners.enabled = true;
+        polkit_agent = true;
       };
 
       theme = {
@@ -114,6 +120,7 @@ in
       };
 
       wallpaper.default.path = wallpaper;
+      widget.tray.hide_passive = false;
 
       desktop_widgets = {
         schema_version = 2;
