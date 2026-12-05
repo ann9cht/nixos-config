@@ -22,17 +22,27 @@
       {
         match.app_id = "^dev.noctalia.luciole$";
         default_floating = true;
-        default_floating_size_px = {
-          width = 864;
-          height = 576;
+        default_floating_size = {
+          width = 0.54;
+          height = 0.64;
+        };
+        default_position = {
+          x = 64;
+          y = 64;
+          anchor = "bottom_right";
         };
       }
       {
         match.app_id = "^kitty$";
         default_floating = true;
-        default_floating_size_px = {
-          width = 530;
-          height = 490;
+        default_floating_size = {
+          width = 0.33;
+          height = 0.55;
+        };
+        default_position = {
+          x = 64;
+          y = 64;
+          anchor = "top_left";
         };
       }
       {
