@@ -31,16 +31,8 @@
         match.app_id = "^kitty$";
         default_floating = true;
         default_floating_size_px = {
-          width = 533;
-          height = 530;
-        };
-      }
-      {
-        match.app_id = "^footclient$";
-        default_floating = true;
-        default_floating_size_px = {
-          width = 520;
-          height = 480;
+          width = 530;
+          height = 490;
         };
       }
       {
