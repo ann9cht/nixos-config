@@ -1,11 +1,10 @@
-{ inputs, pkgs, ... }:
+{ inputs, ... }:
 {
   imports = [ inputs.noctalia.homeModules.default ];
 
   programs.noctalia = {
     enable = true;
-    systemd.enable = false;
-    package = inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default;
+    systemd.enable = true;
 
     settings = {
       shell.polkit_agent = true;
