@@ -23,7 +23,7 @@
           0.333
           0.5
           0.667
-          0.8
+          1.0
         ];
         scrolling.default_extent_fraction = 0.5;
       };
