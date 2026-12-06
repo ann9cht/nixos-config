@@ -1,9 +1,4 @@
-{
-  inputs,
-  pkgs,
-  vars,
-  ...
-}:
+{ inputs, pkgs, ... }:
 {
   imports = [ inputs.fcitx5-lotus.nixosModules.fcitx5-lotus ];
 
@@ -15,11 +10,4 @@
       addons = [ inputs.fcitx5-lotus.packages.${pkgs.stdenv.hostPlatform.system}.fcitx5-lotus ];
     };
   };
-
-  services.fcitx5-lotus = {
-    enable = true;
-    users = [ vars.username ];
-  };
-
-  boot.kernelModules = [ "uinput" ];
 }
