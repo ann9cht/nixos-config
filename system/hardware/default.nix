@@ -4,7 +4,7 @@
     ./bluetooth.nix
     ./ddc.nix
     ./graphics.nix
-    ./keyd.nix
+    #./keyd.nix
     ./power.nix
   ];
 }
