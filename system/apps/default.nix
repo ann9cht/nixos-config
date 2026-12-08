@@ -1,6 +1,7 @@
 { pkgs, ... }:
 {
   imports = [
+    ./inphic-b2.nix
     ./onlyoffice.nix
     ./steam.nix
     ./waydroid.nix

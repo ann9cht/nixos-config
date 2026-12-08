@@ -26,6 +26,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    inphic-b2.url = "path:/home/ann9cht/Projects/inphic-b2-linux";
+
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
       inputs = {
