@@ -4,6 +4,6 @@
 
   programs.inphic-b2 = {
     enable = true;
-    autostart = true;
+    systemd.enable = true;
   };
 }
