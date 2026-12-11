@@ -6,7 +6,7 @@
 
   nixpkgs = {
     config.allowUnfree = true;
-    overlays = [ (import ../../../overlays { inherit inputs; }) ];
+    overlays = [ (import "${inputs.self}/overlays" { inherit inputs; }) ];
   };
 
   documentation.enable = false;

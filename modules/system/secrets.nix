@@ -4,15 +4,18 @@
   vars,
   ...
 }:
+let
+  secretsDir = inputs.self + "/secrets";
+in
 {
   imports = [ inputs.agenix.nixosModules.default ];
 
   age = {
     identityPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
     secrets = {
-      password.file = ../../secrets/password.age;
+      password.file = secretsDir + "password.age";
       git-key = {
-        file = ../../secrets/git-key.age;
+        file = secretsDir + "git-key.age";
         owner = vars.username;
         mode = "0400";
       };
