@@ -5,5 +5,6 @@
   programs.inphic-b2 = {
     enable = true;
     systemd.enable = true;
+    terminals = [ "kitty" ];
   };
 }

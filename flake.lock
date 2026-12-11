@@ -156,8 +156,8 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796870898,
-        "narHash": "sha256-DLZ/PToKnn/5J8jYVNIEysrd/ORXJhBIoNIAqIskHJI=",
+        "lastModified": 1796983107,
+        "narHash": "sha256-yIMJcNTfX70pycXKIm102iIqF7bHvLQRwnjdp2oy4nw=",
         "path": "/home/ann9cht/Projects/inphic-b2-linux",
         "type": "path"
       },

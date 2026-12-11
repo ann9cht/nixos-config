@@ -8,7 +8,6 @@
     profiles.default = {
       extensions = with pkgs.vscode-extensions; [
         jnoortheen.nix-ide
-        sumneko.lua
         christian-kohler.path-intellisense
         mkhl.direnv
       ];
