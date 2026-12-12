@@ -1,6 +1,7 @@
 {
   imports = [
     ./home-manager.nix
+    ./network.nix
     ./snapper.nix
 
     ./apps
@@ -8,7 +9,6 @@
     ./core
     ./desktop
     ./hardware
-    ./network
     ./nix
   ];
 }

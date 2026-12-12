@@ -1,10 +1,4 @@
 {
-  imports = [
-    ./kdeconnect.nix
-    ./sunshine.nix
-    ./tailscale.nix
-  ];
-
   networking.networkmanager = {
     enable = true;
     dns = "systemd-resolved";
