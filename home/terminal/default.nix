@@ -10,6 +10,5 @@
     ./tools/direnv.nix
     ./tools/fastfetch.nix
     ./tools/git.nix
-    ./tools/zoxide.nix
   ];
 }
