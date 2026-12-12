@@ -1,3 +1,7 @@
+{ lib, ... }:
+let
+  ws = map toString (lib.range 1 9);
+in
 {
   programs.umbriel.settings = {
     keybinds = {
@@ -50,11 +54,11 @@
       };
 
       # chụp màn hình
-      "Print" = {
+      "Mod+P" = {
         action = "spawn noctalia msg screenshot-window";
         repeat = false;
       };
-      "Ctrl+Print" = {
+      "Mod+Ctrl+P" = {
         action = "spawn noctalia msg screenshot-fullscreen";
         repeat = false;
       };
@@ -131,11 +135,11 @@
         action = "window-toggle-floating";
         repeat = false;
       };
-      "Mod+Shift+Space" = {
+      "Mod+Shift+Tab" = {
         action = "window-focus-switch-floating";
         repeat = false;
       };
-      "Mod+P" = {
+      "Mod+Alt+P" = {
         action = "window-toggle-pinned";
         repeat = false;
       };
@@ -166,26 +170,6 @@
         repeat = false;
       };
 
-      # KGLV
-      "Mod+1" = "workspace-switch 1";
-      "Mod+2" = "workspace-switch 2";
-      "Mod+3" = "workspace-switch 3";
-      "Mod+4" = "workspace-switch 4";
-      "Mod+5" = "workspace-switch 5";
-      "Mod+6" = "workspace-switch 6";
-      "Mod+7" = "workspace-switch 7";
-      "Mod+8" = "workspace-switch 8";
-      "Mod+9" = "workspace-switch 9";
-      "Mod+Alt+1" = "window-move-to-workspace 1";
-      "Mod+Alt+2" = "window-move-to-workspace 2";
-      "Mod+Alt+3" = "window-move-to-workspace 3";
-      "Mod+Alt+4" = "window-move-to-workspace 4";
-      "Mod+Alt+5" = "window-move-to-workspace 5";
-      "Mod+Alt+6" = "window-move-to-workspace 6";
-      "Mod+Alt+7" = "window-move-to-workspace 7";
-      "Mod+Alt+8" = "window-move-to-workspace 8";
-      "Mod+Alt+9" = "window-move-to-workspace 9";
-
       # Scratchpad
       "Mod+Alt+A" = {
         action = "window-move-to-scratchpad";
@@ -197,6 +181,8 @@
         repeat = false;
       };
       "Mod+Alt+F1" = "scratchpad-focus-next";
-    };
+    }
+    // lib.genAttrs' ws (n: lib.nameValuePair "Mod+${n}" "workspace-switch --index ${n}")
+    // lib.genAttrs' ws (n: lib.nameValuePair "Mod+Alt+${n}" "window-move-to-workspace --index ${n}");
   };
 }
