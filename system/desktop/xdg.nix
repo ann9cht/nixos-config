@@ -4,10 +4,9 @@
     enable = true;
     extraPortals = [
       inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
-      pkgs.xdg-desktop-portal-gtk
     ];
     config.umbriel = {
-      default = [ "gtk" ];
+      default = [ "umbriel" ];
       "org.freedesktop.impl.portal.FileChooser" = [ "luciole" ];
     };
   };
